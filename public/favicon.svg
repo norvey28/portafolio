@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#0d0208"/>
-  <text x="4" y="24" font-family="monospace" font-size="20" fill="#00ff41">$_</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#FFC629"/><rect x="5" y="8" width="22" height="6" fill="#12305A"/><rect x="5" y="18" width="6" height="6" fill="#12305A"/></svg>

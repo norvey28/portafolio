@@ -1,0 +1,104 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Norvey Alfonso Peña Romero",
+    "label": "Desarrollador Backend Java",
+    "email": "norveyalfonso28@gmail.com",
+    "url": "https://portafolio-three-eosin.vercel.app",
+    "summary": "Desarrollador backend con más de 4 años de experiencia en software, más de 3 de ellos con Java y Spring Boot, además de trabajo full stack con Vue 3 y administración de PostgreSQL. En Fondo Acción rediseñé la plataforma interna, reduje consultas pesadas de hasta 30 segundos a un máximo de 5 y automaticé los reportes financieros para el Banco Mundial. Actualmente trabajo en Inetum, en un proyecto del sector bancario.",
+    "location": { "city": "Bogotá", "countryCode": "CO" },
+    "profiles": [
+      { "network": "LinkedIn", "username": "norvey-pena-romero", "url": "https://www.linkedin.com/in/norvey-pena-romero/" },
+      { "network": "GitHub", "username": "norvey28", "url": "https://github.com/norvey28" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Inetum",
+      "position": "Programador Staff",
+      "location": "Bogotá (remoto)",
+      "startDate": "2026-07",
+      "highlights": [
+        "Asignado a un proyecto del sector bancario, en etapa de formación técnica.",
+        "Formación en desarrollo seguro y en frameworks Java corporativos para servicios y procesos bancarios."
+      ]
+    },
+    {
+      "name": "Fondo Acción",
+      "position": "Administrador de bases de datos y desarrollador full stack",
+      "location": "Bogotá",
+      "startDate": "2023-03",
+      "endDate": "2026-07",
+      "highlights": [
+        "Rediseñé la plataforma interna de contratos y proyectos: pasó de Java 7 a Java 21, con Spring Boot, Vue 3, PostgreSQL y APIs REST.",
+        "Optimicé las consultas más pesadas, que pasaron de hasta 30 segundos a un máximo de 5.",
+        "Automaticé los reportes financieros para el Banco Mundial, que antes se elaboraban a mano y que hoy el equipo usa para contrastar sus cuentas.",
+        "Lideré y capacité a 4 aprendices SENA, desde los requerimientos hasta la puesta en producción.",
+        "Implementé revisión obligatoria de código, pruebas con JUnit y despliegue continuo con GitHub Actions.",
+        "Integré la aplicación contable (Oracle) con el sistema interno y automaticé los informes contables.",
+        "Administré servidores Linux con Nginx y certificados SSL, separé los ambientes de desarrollo y producción, y automaticé respaldos con Bash."
+      ]
+    },
+    {
+      "name": "Avantel",
+      "position": "Analista de programación y aprendiz SENA",
+      "location": "Bogotá",
+      "startDate": "2018-04",
+      "endDate": "2019-03",
+      "highlights": [
+        "Como analista, mantuve el ERP y desarrollé interfaces en JSF.",
+        "Como aprendiz, desarrollé módulos para la intranet con HTML, CSS, JavaScript y jQuery."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Integración de pagos",
+      "description": "Simula un caso común en las empresas: conectar una aplicación moderna con un sistema antiguo de pagos, sin tener que reemplazarlo.",
+      "keywords": ["Java", "Spring Boot", "Apache Camel", "SOAP", "RabbitMQ", "Docker"],
+      "url": "https://github.com/norvey28/ESB-Simulacion"
+    },
+    {
+      "name": "API con buenas prácticas",
+      "description": "Un servicio pequeño y ordenado, con validación de datos, manejo de errores y pruebas automáticas. Muestra cómo organizo el código.",
+      "keywords": ["Java 21", "Spring Boot", "JPA", "JUnit"],
+      "url": "https://github.com/norvey28/buenas-practicas-java"
+    },
+    {
+      "name": "Recomendaciones de acciones",
+      "description": "Reúne opiniones de analistas de bolsa, les asigna un puntaje y las ordena en compra, mantener o venta.",
+      "keywords": ["Go", "CockroachDB", "Vue", "TypeScript"],
+      "url": "https://github.com/norvey28/Stock-investment"
+    }
+  ],
+  "skills": [
+    { "name": "Backend", "keywords": ["Java (8 a 21)", "Spring Boot", "Hibernate", "JSF", "APIs REST"] },
+    { "name": "Bases de datos", "keywords": ["PostgreSQL (avanzado)", "MySQL", "Oracle (básico)"] },
+    { "name": "Frontend", "keywords": ["JavaScript", "Vue 3", "PrimeVue", "HTML", "CSS"] },
+    { "name": "DevOps", "keywords": ["Git", "GitHub Actions", "Linux (Ubuntu)", "Nginx", "Tomcat", "GlassFish", "Bash"] },
+    { "name": "Calidad y metodología", "keywords": ["JUnit", "Revisión de código", "Scrum"] }
+  ],
+  "languages": [
+    { "language": "Español", "fluency": "nativo" },
+    { "language": "Inglés", "fluency": "intermedio en lectura y escritura" }
+  ],
+  "education": [
+    { "institution": "Politécnico Grancolombiano", "area": "Ingeniería de Software", "studyType": "En curso (virtual)" },
+    { "institution": "Universidad Distrital Francisco José de Caldas", "area": "Tecnología en Sistematización de Datos", "endDate": "2023-03" },
+    { "institution": "SENA", "area": "Técnico en Programación de Software", "endDate": "2019-01" }
+  ],
+  "certificates": [
+    { "name": "HashiCorp Terraform Associate (004)", "issuer": "En preparación" },
+    { "name": "Curso de preparación AWS Solutions Architect Associate", "issuer": "Udemy Business, 2026" },
+    { "name": "Introduction to Cybersecurity", "issuer": "Cisco, 2026" },
+    { "name": "Desarrollo seguro y frameworks Java corporativos", "issuer": "Formación en Inetum, 2026" }
+  ],
+  "meta": {
+    "portafolio": {
+      "titular": "Modernizo sistemas viejos para que la gente deje de esperar.",
+      "presentacion": "Soy desarrollador Java y vivo en Bogotá. Trabajo con Spring Boot, bases de datos PostgreSQL y Vue, desde entender el problema hasta dejar la solución funcionando.",
+      "logrosPorEmpleo": 4,
+      "comparacion": { "antes": 30, "ahora": 5 }
+    }
+  }
+}

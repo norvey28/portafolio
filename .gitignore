@@ -36,3 +36,7 @@ pnpm-debug.log*
 
 # Local claude config
 .claude/
+
+# Archivos que se generan desde src/datos/resume.json
+generados/
+public/hoja-de-vida-norvey-pena.pdf
